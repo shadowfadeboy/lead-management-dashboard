@@ -1,1 +1,1 @@
-![lead management Dashboard](images/lead-management-dashboard.png)
+![Leads Management Dashboard](lead-management-dashboard.png)
