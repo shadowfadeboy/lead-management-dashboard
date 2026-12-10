@@ -1,1 +1,1 @@
-![HR Dashboard](images/lead-management-dashboard.png)
+![lead management Dashboard](images/lead-management-dashboard.png)
